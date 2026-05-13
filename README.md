@@ -56,6 +56,10 @@ Working with data in-memory without maintaining a constant connection.
 > **Performance Note:** This project highlights that while the `DataSet` is versatile, it should be used sparingly. The `SqlDataReader` is significantly faster and more efficient for most data-reading scenarios. SqlDataReader is the preferred choice for performance-critical applications due to its minimal footprint..
 
 ---
+## ⚠️ Important Note
+All operations take place on a database containing two tables: The Countries table has two columns: ID and CountryName. The Contacts table has seven columns: ID, FirstName, LastName, Email, Phone, Address, and CountryID.
+
+---
 
 ## 👤 About the Author
 
